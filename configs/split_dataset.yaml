@@ -1,0 +1,25 @@
+# 一键处理使用的任务和类别配置
+task: segment         # detect 或 segment
+classes: classes.yaml # 相对于本 YAML
+
+# 原始数据根目录。相对路径以本 YAML 所在目录为基准。
+data_root: ../data/raw_data
+
+# 输入目录。相对路径以 data_root 为基准。
+images: images
+depth: depth          # 仅 RGB 数据填 null
+labels: labels_seg    # YOLO TXT，可用于检测或实例分割
+
+ratio: [8, 1, 1]      # train / val / test
+seed: 42
+
+# 输出目录。相对路径以本 YAML 所在目录为基准。
+output: ../data/dataset/rgbd_yolo_seg
+images_dir: images
+depth_dir: depth
+labels_dir: labels
+
+# 命名模板：null 保留原文件名
+filename_template: null
+# filename_template: "d405_{stem}"
+# filename_template: "d405_{split}_{index:06d}"

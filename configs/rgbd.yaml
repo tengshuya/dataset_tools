@@ -1,0 +1,28 @@
+# 1. 任务设置
+mode: rgbd
+task: segment
+classes: classes.yaml
+
+# 2. 输入数据
+data_root: /home/mkzy/yanpp/data/raw_data
+
+images: images           # RGB 图像目录
+depth: depth             # 深度图目录
+annotations: images      # LabelMe JSON 所在目录
+labels: labels_seg       # 已有 TXT 目录，仅单独划分时使用
+
+# 3. 数据集划分
+ratio: [8, 1, 1]         # 训练集、验证集、测试集比例
+seed: 42                 # 随机种子
+
+# 4. 输出目录
+output: /home/mkzy/yanpp/data/dataset/rgbd_seg
+
+images_dir: images       # RGB 图像输出目录名
+depth_dir: depth         # 深度图输出目录名
+labels_dir: labels       # 标注输出目录名
+
+# 5. 文件命名
+filename_template: null  # 保留原文件名
+# filename_template: "d405_{stem}"
+# filename_template: "d405_{split}_{index:06d}"

@@ -1,0 +1,14 @@
+# 类别 ID 从 0 连续编号。换数据集时修改这里即可。
+names:
+  0: rock_bolt
+  1: drill_rod
+  2: resin_capsule
+
+# LabelMe 中的其他写法（可选）
+aliases:
+  锚杆: rock_bolt
+  钻杆: drill_rod
+  锚固剂: resin_capsule
+
+# 允许 rock_bolt_01、rock_bolt_02 等实例编号
+strip_instance_suffix: true
