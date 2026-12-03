@@ -6,3 +6,4 @@ data/
 runs/
 *.csv
 .DS_Store
+log/

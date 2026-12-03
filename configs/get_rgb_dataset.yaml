@@ -4,7 +4,7 @@ task: segment            # detect：目标检测；segment：实例分割
 classes: classes.yaml    # 类别配置文件
 
 # 2. 输入数据
-data_root: ../data/raw_data  # 原始数据根目录
+data_root: /home/mkzy/yanpp/data/raw_data  # 原始数据根目录
 
 images: images           # RGB 图像目录
 depth: null              # 纯 RGB 模式无需深度图
@@ -17,7 +17,7 @@ seed: 42                 # 随机种子
 
 # 4. 输出目录
 
-output: ../data/dataset/rgb_seg
+output: /home/mkzy/yanpp/data/dataset/rgb_seg
 
 images_dir: images       # RGB 图像输出目录名
 depth_dir: depth         # 深度图输出目录名
